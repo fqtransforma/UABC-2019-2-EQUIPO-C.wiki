@@ -31,5 +31,11 @@ El código está organizado en una biblioteca de clases donde cada clase está o
 ### Constantes de velocidad
 Las clases que implementan entidades con movimiento (Player, Camion) cuentan con constantes `SPEED `que se pueden modificar para controlar la velocidad con la que se desplaza el jugador o el camión, así, se puede manipular la dificultad del juego.
 
-### Clases resourceLoaders (AudioLoader/ImageLoader)
-Se utiliza para cargar las imágenes y el audio de forma independiente a la ejecución del programa. Éstos recursos se utilizan dentro de la clase Main para dibujar el sprite correspondiente al objeto en pantalla y reproducir el audio del juego. 
+### - Paquetes - 
+
+### resourceLoaders (AudioLoader/ImageLoader)
+Se utiliza para cargar las imágenes y el audio de forma independiente a la ejecución del programa. Éstos recursos se utilizan dentro de la clase Main para dibujar el sprite correspondiente al objeto en pantalla y reproducir el audio del juego.
+
+### controller (ControlInput, ControlSetup)
+La clase "ControlInput" es la que se encarga de manejar las acciones que realiza el usuario, ya sea si usa algun boton tactil o presiona una flecha en el teclado, esta clase tiene una serie de booleanos que identifican el estado de cada uno de estos botones de forma sincronizada con su contraparte (teclado / pantalla tactil). 
+
